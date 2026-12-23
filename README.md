@@ -1,6 +1,6 @@
 # Telco Churn & Revenue-at-Risk Dashboard
 
-An interactive dashboard that estimates the probability of customers canceling their service based on account and billing information, subscribed services, and customer demographics. It helps businesses build proactive retention and revenue-protection strategies.
+An interactive Streamlit dashboard that estimates the probability that a telecom customer will cancel, based on account and billing information, subscribed services, and demographics. It uses a Logistic Regression classifier trained on the Telco Customer Churn dataset, and it shows the expected monthly revenue at risk, calculated as each customer's monthly charges multiplied by their predicted churn probability.
 
 ## Business Problem
 
